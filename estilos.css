@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+/* 🔵 Fondo con imagen (Nuevo) */
+.fondo-imagen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("fondo.jpg"); /* Aquí pones tu imagen */
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  filter: brightness(0.65);
+}
+
+/* Encabezado */
+header {
+  background-color: #0c213d;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 20px rgba(0, 162, 255, 0.5);
+  text-align: center;
+  padding: 20px 0;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.card {
+  background: rgba(10, 25, 47, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.4);
+  max-width: 450px;
+  width: 100%;
+}
+
+h2 {
+  text-align: center;
+  color: #00eaff;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #00eaff;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+.error {
+  color: rgb(255, 129, 129);
+  font-size: 0.9em;
+  margin: 3px 0 10px 0;
+  height: 15px;
+}
+
+.botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background-color: #0099cc;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #005f7a;
+}
+
+.progreso-container {
+  width: 100%;
+  background-color: #00000050;
+  border-radius: 10px;
+  height: 12px;
+  margin-top: 20px;
+}
+
+#barraProgreso {
+  height: 100%;
+  width: 0%;
+  background-color: #00ffaa;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* Datos mostrados */
+.datosMostrados {
+  margin-top: 25px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #00eaff;
+  display: none;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  background-color: #0c213d;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+}
